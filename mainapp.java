@@ -7,8 +7,7 @@ public class mainapp {
         Random rand = new Random();
 
         System.out.println("=====================================Welcome! Number Guessing Game=================================================");
-        System.out.println("This game is Developed by Mayank Kumar");
-        System.out.println("The language which is used while making this project is Core java");
+        
         int Random_num = rand.nextInt(10) + 1;
         int guess;
         int attempts = 0;
